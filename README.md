@@ -19,6 +19,8 @@
 ## ⛰️ University of Hawaiʻi at Mānoa (4):
 
 * **AWR-233 Volcanic Crises Awareness** — [👁️ View Certificate](https://drive.google.com/file/d/11vXnkFIWboEFqDjhxdvA2J2NGyKqbobL/preview)
+* **AWR-308 Building Disaster Resilience for Caregivers** — [👁️ View Certificate](https://drive.google.com/file/d/1oUhgUZzpEzjWbNT2W9p_kJtk3wsBI4d-/preview)
+* **AWR-310 Building Disaster Resilience for Community Leadership** — [👁️ View Certificate](https://drive.google.com/file/d/1-0Z83dGEqXuRa3FVKTCdqYzrIk6IS5nR/preview)
 * **AWR-322 Natural Disaster Awareness for Security Professionals** — [👁️ View Certificate](https://drive.google.com/file/d/18wFgw0Yn48U3fmqN1loVPEVX9NgP35F5/preview)
 * **AWR-377 Disaster Resilience for Small Businesses** — [👁️ View Certificate](https://drive.google.com/file/d/1K3MnLGeDKtOBXGUSNu1TXZyZykTrxRAA/preview)
 * **PER-304 Social Media Platforms in Disaster Management** — [👁️ View Certificate](https://drive.google.com/file/d/1ACZz2BauV8LqFmuVlCRUwJ_C9Huniy5v/preview)
